@@ -4,7 +4,7 @@ A cardboard dollhouse with working lights and a fan, built to demonstrate electr
 
 ## Demo Video
 
-[Watch the demo video](https://youtu.be/5RdiFoPki1c)
+[Watch the demo video here](https://youtu.be/5RdiFoPki1c)
 
 ## Overview
 
