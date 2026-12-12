@@ -80,4 +80,6 @@ The full presentation is in this repo: [View the slides (PDF)](/Electromagenetis
 
 ## Credits
 
-Built by Anali Bailey, Jonathan Rojas, and Santos Ruiz.
+Built by Anali Bailey, Jonathan Rojas, and Santos Ruiz
+
+PHYS 2326: Electromagnetism, Fall 2024
